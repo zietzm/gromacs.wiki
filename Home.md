@@ -20,14 +20,19 @@
 * Think about how Composition_Change.py could more randomly select lipids to convert. This could possibly reduce the number of micelles produced. 
 
 **Timeline**
+
 09 APR 2016:
+
 Reorganized the directory structure to make things more clear. Results is the directory with files pulled from the workstation. Doc is all forms of documentation like self-made manuals on software usage, etc. Pkg is the current simulation package. This also acts as the working directory. Python bin and StableFiles hold files which have undergone sufficient development for the current project and are now fully functional. In the future, I will use GitHub version control to track changes made. This will allow me to keep my working directory as pkg and track changes without creating a new folder and run package for every major change I make. 
 
 
 08 APR 2016:
+
 Meeting with PI to discuss most recent results. Need to increase box size so that no edge of the bicelle is across a PBC. Additionally, it may be necessary to run a simulation in which bilayer headgroups are fixed so that DBPC do not bud off and form micelles. This simulation would be run, and then the position restraints are be released. Next we could have the production Martini MD run. Such a simulation would allow the bilayer and water to adjust and account for the vacuums created internally before the production run. 
 
+
 06-07 APR 2016:
+
 Generated what appears to be a bicelle. It is difficult to tell because it goes across two periodic boundary conditions (PBC) and is therefore an infinite plane. Additionally, it appears that many short-tailed lipids have budded off and formed micelles.
 
 Created a bash script file to run this simulation in a complete package. Script includes several new python files which to various mundane tasks like generating topology, removing water, converting from PDB to CSV, changing box size, etc.
