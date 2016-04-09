@@ -1,37 +1,38 @@
 # Lipid Bicelle Assembly
-**Procedure Outline**
+## Procedure Outline##
+
 1. Equilibrate existing bilayer
-2. Change composition of Martini dppc_bilayer.gro to include short-tailed lipids
-3. Equilibrate the system
-4. Remove water
-5. Replicate bilayer
-6. Increase box size
-7. Solvate with ~ 20,000 W
-8. Equilibrate
-9. Run full martini_md.mdp minimization
+1. Change composition of Martini dppc_bilayer.gro to include short-tailed lipids
+1. Equilibrate the system
+1. Remove water
+1. Replicate bilayer
+1. Increase box size
+1. Solvate with ~ 20,000 W
+1. Equilibrate
+1. Run full martini_md.mdp minimization
 
 [RunSim Bash Script](https://github.com/zietzm/gromacs-information/blob/master/RunSim.sh)
 
-**To-Do**
+##To-Do##
 * Increase box size to prevent the bicelle from becoming rectangular across the PBC.
 * Learn how to position-restrain lipid headgroups for an equilibration run
 * Read the VMD manual. Specifically, learn the TK Console language so that we can use it for analysis of outputs. 
 * Read literature to determine interesting questions that can be asked about bicelles and the methods that allow us to answer these questions. Eg: analyze trajectory file to determine (what?).
 * Think about how Composition_Change.py could more randomly select lipids to convert. This could possibly reduce the number of micelles produced. 
 
-**Timeline**
+##Timeline##
 
-09 APR 2016:
+**09 APR 2016:**
 
 Reorganized the directory structure to make things more clear. Results is the directory with files pulled from the workstation. Doc is all forms of documentation like self-made manuals on software usage, etc. Pkg is the current simulation package. This also acts as the working directory. Python bin and StableFiles hold files which have undergone sufficient development for the current project and are now fully functional. In the future, I will use GitHub version control to track changes made. This will allow me to keep my working directory as pkg and track changes without creating a new folder and run package for every major change I make. 
 
 
-08 APR 2016:
+**08 APR 2016:**
 
 Meeting with PI to discuss most recent results. Need to increase box size so that no edge of the bicelle is across a PBC. Additionally, it may be necessary to run a simulation in which bilayer headgroups are fixed so that DBPC do not bud off and form micelles. This simulation would be run, and then the position restraints are be released. Next we could have the production Martini MD run. Such a simulation would allow the bilayer and water to adjust and account for the vacuums created internally before the production run. 
 
 
-06-07 APR 2016:
+**06-07 APR 2016:**
 
 Generated what appears to be a bicelle. It is difficult to tell because it goes across two periodic boundary conditions (PBC) and is therefore an infinite plane. Additionally, it appears that many short-tailed lipids have budded off and formed micelles.
 
