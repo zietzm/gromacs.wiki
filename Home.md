@@ -32,4 +32,6 @@ Generated what appears to be a bicelle. It is difficult to tell because it goes 
 
 Created a bash script file to run this simulation in a complete package. Script includes several new python files which to various mundane tasks like generating topology, removing water, converting from PDB to CSV, changing box size, etc.
 
-
+![](https://github.com/zietzm/gromacs-information/blob/master/images/bicelle1.JPG)
+![](https://github.com/zietzm/gromacs-information/blob/master/images/bicelle2.JPG)
+![](https://github.com/zietzm/gromacs-information/blob/master/images/bicelle3.JPG)
