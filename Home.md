@@ -28,6 +28,11 @@
 
 Simulation with increased box size. Increased Z height to avoid constant crossing of vertical PBC and increased Y length to avoid an endless rectangular "quasi-bicelle". Additionally, with an increased box size, it is necessary to increase the number of water molecules present. For a new box size of 25 25 10, we need 31,000 W to maintain the same water density. I caught an error in ChangeBox.py. It was looking to replace the dppc_bilayer box size instead of the replicated bilayer box size. 
 
+![](https://github.com/zietzm/gromacs-information/images/vmBicelle9-1.png)
+
+This simulation gave the above lipid bilayer cylinder. A longer minimization with lipid headgroups held in place
+conducted before the production run should give a better result. Currently, when the system is released for the production run, lipid tails are exposed to water. This leads to very high free energy at the start of the system, and, presumably, to the merging of two bilayer sides to make a cylinder. 
+
 **09 APR 2016:**
 
 Reorganized the directory structure to make things more clear. Results is the directory with files pulled from the workstation. Doc is all forms of documentation like self-made manuals on software usage, etc. Pkg is the current simulation package. This also acts as the working directory. Python bin and StableFiles hold files which have undergone sufficient development for the current project and are now fully functional. In the future, I will use GitHub version control to track changes made. This will allow me to keep my working directory as pkg and track changes without creating a new folder and run package for every major change I make. 
