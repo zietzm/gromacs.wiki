@@ -25,7 +25,7 @@
 
 **10 APR 2016:**
 
-Simulation with increased box size. Increased Z height to avoid constant crossing of vertical PBC and increased Y length to avoid an endless rectangular "quasi-bicelle". Edited ChangeBox.py to make these revisions.
+Simulation with increased box size. Increased Z height to avoid constant crossing of vertical PBC and increased Y length to avoid an endless rectangular "quasi-bicelle". Additionally, with an increased box size, it is necessary to increase the number of water molecules present. For a new box size of 25 25 10, we need 32650 W to maintain the same water density. 
 
 **09 APR 2016:**
 
