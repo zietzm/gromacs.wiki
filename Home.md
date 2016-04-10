@@ -23,6 +23,10 @@
 
 ##Timeline##
 
+**10 APR 2016:**
+
+Simulation with increased box size. Increased Z height to avoid constant crossing of vertical PBC and increased Y length to avoid an endless rectangular "quasi-bicelle". Edited ChangeBox.py to make these revisions.
+
 **09 APR 2016:**
 
 Reorganized the directory structure to make things more clear. Results is the directory with files pulled from the workstation. Doc is all forms of documentation like self-made manuals on software usage, etc. Pkg is the current simulation package. This also acts as the working directory. Python bin and StableFiles hold files which have undergone sufficient development for the current project and are now fully functional. In the future, I will use GitHub version control to track changes made. This will allow me to keep my working directory as pkg and track changes without creating a new folder and run package for every major change I make. 
