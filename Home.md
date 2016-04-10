@@ -15,6 +15,7 @@
 
 ##To-Do##
 * Increase box size to prevent the bicelle from becoming rectangular across the PBC.
+* Learn to use MDAnalysis. This will **drastically** simplify most of my existing python scripts
 * Learn how to position-restrain lipid headgroups for an equilibration run
 * Read the VMD manual. Specifically, learn the TK Console language so that we can use it for analysis of outputs. 
 * Read literature to determine interesting questions that can be asked about bicelles and the methods that allow us to answer these questions. Eg: analyze trajectory file to determine (what?).
