@@ -15,6 +15,7 @@
 
 ##To-Do##
 * Increase box size to prevent the bicelle from becoming rectangular across the PBC.
+* Create a script that incorporates MDAnalysis to change composition and bypass PDB_to_CSV.py
 * Learn to use MDAnalysis. This will **drastically** simplify most of my existing python scripts
 * Learn how to position-restrain lipid headgroups for an equilibration run
 * Read the VMD manual. Specifically, learn the TK Console language so that we can use it for analysis of outputs. 
