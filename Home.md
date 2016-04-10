@@ -28,7 +28,7 @@
 
 Simulation with increased box size. Increased Z height to avoid constant crossing of vertical PBC and increased Y length to avoid an endless rectangular "quasi-bicelle". Additionally, with an increased box size, it is necessary to increase the number of water molecules present. For a new box size of 25 25 10, we need 31,000 W to maintain the same water density. I caught an error in ChangeBox.py. It was looking to replace the dppc_bilayer box size instead of the replicated bilayer box size. 
 
-![](https://github.com/zietzm/gromacs-information/images/vmBicelle9-1.png)
+![](https://github.com/zietzm/gromacs-information/blob/master/images/vmBicelle9-2.png)
 
 This simulation gave the above lipid bilayer cylinder. A longer minimization with lipid headgroups held in place
 conducted before the production run should give a better result. Currently, when the system is released for the production run, lipid tails are exposed to water. This leads to very high free energy at the start of the system, and, presumably, to the merging of two bilayer sides to make a cylinder. 
