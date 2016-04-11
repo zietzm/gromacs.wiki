@@ -14,13 +14,15 @@
 [RunSim Bash Script](https://github.com/zietzm/gromacs-information/blob/master/RunSim.sh)
 
 ##To-Do##
-* Increase box size to prevent the bicelle from becoming rectangular across the PBC.
 * Create a script that incorporates MDAnalysis to change composition and bypass PDB_to_CSV.py
 * Learn to use MDAnalysis. This will **drastically** simplify most of my existing python scripts
-* Learn how to position-restrain lipid headgroups for an equilibration run
+* Learn how to position-restrain lipid headgroups for an equilibration run. This is done with a position restraint .itp file which will be included in the topology.
 * Read the VMD manual. Specifically, learn the TK Console language so that we can use it for analysis of outputs. 
 * Read literature to determine interesting questions that can be asked about bicelles and the methods that allow us to answer these questions. Eg: analyze trajectory file to determine (what?).
 * Think about how Composition_Change.py could more randomly select lipids to convert. This could possibly reduce the number of micelles produced. 
+
+##Done##
+* Increase box size to prevent the bicelle from becoming rectangular across the PBC.
 
 ##Timeline##
 
