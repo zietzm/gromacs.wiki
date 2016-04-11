@@ -30,8 +30,9 @@ Simulation with increased box size. Increased Z height to avoid constant crossin
 
 ![](https://github.com/zietzm/gromacs-information/blob/master/images/vmBicelle9-2.png)
 
-This simulation gave the above lipid bilayer cylinder. A longer minimization with lipid headgroups held in place
-conducted before the production run should give a better result. Currently, when the system is released for the production run, lipid tails are exposed to water. This leads to very high free energy at the start of the system, and, presumably, to the merging of two bilayer sides to make a cylinder. 
+![](https://github.com/zietzm/gromacs-information/blob/master/images/vmBicelle10.png)
+
+This simulation gave the above lipid bilayer cylinder. Another, identical run gave the second image. A longer minimization with lipid headgroups held in place conducted before the production run should give a better result. Currently, when the system is released for the production run, lipid tails are exposed to water. This leads to very high free energy at the start of the system, and, presumably, to the merging of two bilayer sides to make a cylinder. 
 
 **09 APR 2016:**
 
