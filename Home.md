@@ -11,7 +11,7 @@
 1. Equilibrate
 1. Run full martini_md.mdp minimization
 
-[RunSim Bash Script](https://github.com/zietzm/gromacs-information/blob/master/RunSim.sh)
+[RunSim Bash Script](https://github.com/zietzm/gromacs-information/blob/pkg/RunSim.sh)
 
 ##To-Do##
 * Create a script that incorporates MDAnalysis to change composition and bypass PDB_to_CSV.py
