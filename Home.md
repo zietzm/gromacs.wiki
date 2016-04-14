@@ -26,6 +26,10 @@
 
 ##Timeline##
 
+**14 APR 2016:**
+
+Spent all morning editing python files and RunSim.sh to include MDAnalysis tools. This DRASTICALLY improved the simplicity of most python files and allows me to totally stop all conversion between pdb, csv, and gro. Everything can now be done in gro files. This afternoon, I need to generate a position restraint file that holds NC3 (and perhaps other atoms) of each lipid at a constant position for a specific minimization, just before the production run. I hope to send this run off tonight so that it can be ready in the morning before the meeting with Bradley, et al. 
+
 **10 APR 2016:**
 
 Simulation with increased box size. Increased Z height to avoid constant crossing of vertical PBC and increased Y length to avoid an endless rectangular "quasi-bicelle". Additionally, with an increased box size, it is necessary to increase the number of water molecules present. For a new box size of 25 25 10, we need 31,000 W to maintain the same water density. I caught an error in ChangeBox.py. It was looking to replace the dppc_bilayer box size instead of the replicated bilayer box size. 
