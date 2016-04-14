@@ -7,7 +7,7 @@
 1. Remove water
 1. Replicate bilayer
 1. Increase box size
-1. Solvate with ~ 20,000 W
+1. Solvate with ~ 30,000 W
 1. Equilibrate
 1. Run full martini_md.mdp minimization
 
