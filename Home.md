@@ -26,6 +26,14 @@
 
 ##Timeline##
 
+**19 APR 2016:**
+
+Spent all afternoon revising files and making absolutely sure that RunBicelle.sh is in perfect working order. Came to the conclusion that by running extended position restraint minimizations with the entire bilayer locked into the center of a large box of water, I should be able to keep micelles from budding off. Additionally, noticed that py-change-comp.py was not giving velocities in the output file. Drastically simplified the file to make sure that output .gro files look exactly like I want. Made a new topology builder and new .itp lipid definitions for the position restraint run/topology/molecules. Changed all file names to be consistent and easily readable. Am hoping to send off production run this evening. It should be by far the best run yet, and should (hopefully) be unbroken across boundaries and consistent to experimental results of bicelles. 
+
+Because I centered the bilayer in box and solvated before I ran a minimization, there is huge free energy on the lipids. This means that I am not able to make a production run and am forced to run extended energy minimizations on position restrained lipids.
+
+If I don't receive the result I am looking for, I could run a secondary position restraint run in which a central region of lipids is position restrained. This could be, say, all lipids within half the radius of the entire bilayer. That would keep lipids from breaking across the PBC for a more extended period of time, while allowing the edges curl in and form a bicelle. I am not sure if a separate 'production run' would even be necessary at that point. The extended half position restraint could be adequate. Or, perhaps not. Maybe we need an unrestrained production run to more realistically model the real world. 
+
 **14 APR 2016:**
 
 Spent all morning editing python files and RunSim.sh to include MDAnalysis tools. This DRASTICALLY improved the simplicity of most python files and allows me to totally stop all conversion between pdb, csv, and gro. Everything can now be done in gro files. This afternoon, I need to generate a position restraint file that holds NC3 (and perhaps other atoms) of each lipid at a constant position for a specific minimization, just before the production run. I hope to send this run off tonight so that it can be ready in the morning before the meeting with Bradley, et al. 
