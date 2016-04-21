@@ -28,6 +28,12 @@
 
 ##Timeline##
 
+**20 APR 2016:**
+
+The last production run did not succeed. It produced an endless rectangular bicelle across the z-axis periodic boundary condition. Either I need to increase the box size a lot in the z- direction, or I need to use position restraints much more.
+
+To use position restraints more effectively, I need to make the full, centered bilayer and solvate it. Then, I need to position restrain ALL lipid atoms and run an energy minimization. This should allow water to disperse. Next should be a position restraint run where only the first atom of each lipid headgroup is position-restrained. Hopefully, this should not take too long, and it should result in lipid tails turning inwards. To be safe, this run should have very strong position restraints on the atoms. Now, I could make a production run. But, I think it may be helpful/necessary to put some position restraints in the production run, or at least in a preliminary md run, to be sure that the bicelle does not cross the z- PBC. 
+
 **19 APR 2016:**
 
 Spent all afternoon revising files and making absolutely sure that RunBicelle.sh is in perfect working order. Came to the conclusion that by running extended position restraint minimizations with the entire bilayer locked into the center of a large box of water, I should be able to keep micelles from budding off. Additionally, noticed that py-change-comp.py was not giving velocities in the output file. Drastically simplified the file to make sure that output .gro files look exactly like I want. Made a new topology builder and new .itp lipid definitions for the position restraint run/topology/molecules. Changed all file names to be consistent and easily readable. Am hoping to send off production run this evening. It should be by far the best run yet, and should (hopefully) be unbroken across boundaries and consistent to experimental results of bicelles. 
