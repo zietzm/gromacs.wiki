@@ -28,6 +28,10 @@
 
 ##Timeline##
 
+**22 APR 2016**
+
+Success! My last run generated a bicelle. The md output gro file was broken across the pbc but was fixed using trjconv. However, I need to be able to save the coordinates of the last frame in the trajectory so that the three gigabyte file isn't needed every time.
+
 **21 APR 2016**
 
 The last run had to be slowly scaled up because it was blowing up at high thread runs. This was because an already solvated bilayer was solvated further, leading to high concentrations of water at very high densities. To correct the flaws of that run, I have started a new run which first removes all water before it solvates the box. This made the free energy significantly lower, allowing me to run at on all threads. While this is nice for computational reasons, it is indicative of the fact that this simulation should produce more reasonable results.
