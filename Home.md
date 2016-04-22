@@ -28,6 +28,10 @@
 
 ##Timeline##
 
+**21 APR 2016**
+
+The last run had to be slowly scaled up because it was blowing up at high thread runs. This was because an already solvated bilayer was solvated further, leading to high concentrations of water at very high densities. To correct the flaws of that run, I have started a new run which first removes all water before it solvates the box. This made the free energy significantly lower, allowing me to run at on all threads. While this is nice for computational reasons, it is indicative of the fact that this simulation should produce more reasonable results.
+
 **20 APR 2016:**
 
 The last production run did not succeed. It produced an endless rectangular bicelle across the z-axis periodic boundary condition. Either I need to increase the box size a lot in the z- direction, or I need to use position restraints much more.
