@@ -1,30 +1,29 @@
 # Lipid Bicelle Assembly
 ## Procedure Outline##
 
-1. Equilibrate existing bilayer
 1. Change composition of Martini dppc_bilayer.gro to include short-tailed lipids
 1. Equilibrate the system
-1. Remove water
 1. Replicate bilayer
 1. Increase box size
-1. Solvate with ~ 30,000 W
-1. Equilibrate
-1. Run full martini_md.mdp minimization
+1. Center the bilayer in the box
+1. Remove water
+1. Add water ~ 40,000 W
+1. Equilibrate using position restraints on every lipid atom
+1. Equilibrate with headgroup position restraints
+1. 50 ns md run with position restraints on headgroups
+1. Run full martini_md.mdp minimization with no position restraints
 
-[RunSim Bash Script](https://github.com/zietzm/gromacs-information/blob/pkg/RunSim.sh)
+[RunSim Bash Script](https://github.com/zietzm/gromacs/blob/sim/bicelle/Run)
 
 ##To-Do##
 
+* Generate bicelle according to own procedure. (Verlet cut-off scheme?)
 * Read the VMD manual. Specifically, learn the TK Console language so that we can use it for analysis of outputs. 
 * Read literature to determine interesting questions that can be asked about bicelles and the methods that allow us to answer these questions. Eg: analyze trajectory file to determine (what?).
 
 ##Done##
 
-* Increase box size to prevent the bicelle from becoming rectangular across the PBC.
-* Create a script that incorporates MDAnalysis to change composition and bypass PDB_to_CSV.py
-* Think about how Composition_Change.py could more randomly select lipids to convert. This could possibly reduce the number of micelles produced. 
-* Learn to use MDAnalysis. This will **drastically** simplify most of my existing python scripts
-* Learn how to position-restrain lipid headgroups for an equilibration run. This is done with a position restraint .itp file which will be included in the topology.
+* Generate bicelle according to Jiang procedure.
 
 ##Timeline##
 
