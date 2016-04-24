@@ -13,7 +13,7 @@
 1. 50 ns md run with position restraints on headgroups
 1. Run full martini_md.mdp minimization with no position restraints
 
-[RunSim Bash Script](https://github.com/zietzm/gromacs/blob/sim/bicelle/Run)
+[RunSim Bash Script](https://github.com/zietzm/gromacs/blob/master/sim/bicelle/Run)
 
 ##To-Do##
 
