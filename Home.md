@@ -27,6 +27,9 @@
 
 ##Timeline##
 
+**25 APR 2016**
+Started a new bicelle production run using DXPC and DTPC lipids. Should complete by tomorrow morning at 8:30. I need to start using XSEDE to accelerate these simulations.
+
 **23 APR 2016** 
 Reorganized the entire directory structure of this repo and renamed it 'gromacs'. Now that we have a bicelle-generating procedure, it is time to move on and attempt to produce a bicelle with lipids that actually exist, according to Martini's .itp files. I will start by generating a bilayer of DXPC lipids, and will then repeat the same procedure from last time with DTPC and DXPC lipids. These, unlike "DBPC" in the last simulation, will be totally unedited and directly from Martini. This should again make our results more reproducible and credible.
 
