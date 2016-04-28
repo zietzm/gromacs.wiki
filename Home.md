@@ -17,6 +17,8 @@
 
 ##To-Do##
 
+* Update top builder, comp change, etc. to be more generalized. Perhaps use argparse python module to make commands easier. Top builder needs to be updated to include .itp files. Either make them, build them, or automatically include them from previous outputs like insane or martinize. Again, argparse would be helpful.
+
 * Generate bicelle according to own procedure. (Verlet cut-off scheme?)
 * Read the VMD manual. Specifically, learn the TK Console language so that we can use it for analysis of outputs. 
 * Read literature to determine interesting questions that can be asked about bicelles and the methods that allow us to answer these questions. Eg: analyze trajectory file to determine (what?).
