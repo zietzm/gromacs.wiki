@@ -17,6 +17,8 @@
 
 ##To-Do##
 
+* Get topology elements for the protein. Make sure to martinize and then check through martini topology file to be sure that we can find the ALA, etc. amino acids inside the topology itp file.
+
 * Update top builder, comp change, etc. to be more generalized. Perhaps use argparse python module to make commands easier. Top builder needs to be updated to include .itp files. Either make them, build them, or automatically include them from previous outputs like insane or martinize. Again, argparse would be helpful.
 
 * Generate bicelle according to own procedure. (Verlet cut-off scheme?)
